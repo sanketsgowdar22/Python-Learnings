@@ -10,3 +10,6 @@ print("*"*20)
 
 for key,value in di.items():
     print(key,"-"*5,value)
+    
+del di["Name"]
+print(di)
