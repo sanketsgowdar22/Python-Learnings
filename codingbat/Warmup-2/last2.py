@@ -1,13 +1,13 @@
 def last2(str):
+    count = 0
     if len(str) == 0:
-        return ""
+        return count
     elif len(str) == 1 or len(str) == 2:
-        return str
+        return count
     elif len(str) > 2:
         substring = str[-2:]
-        count = 0
-        for i in range(len(str)):
-            if substring in str:
+        for i in range(len(str)-2):
+            if substring == str[i:i+2]:
                 count += 1
         return count
 
@@ -15,3 +15,8 @@ def last2(str):
 print(last2('hixxhi'))
 print(last2('xaxxaxaxx'))
 print(last2('axxxaaxx'))
+
+# str = "hixxhi"
+# i = 0
+# print(str[i:i+2])
+# print(str[len(str)-2:len(str)])
