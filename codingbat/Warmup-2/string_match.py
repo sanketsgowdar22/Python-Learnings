@@ -18,3 +18,15 @@ def string_match(a, b):
   return count
 
 print(string_match('xxcaazz', 'xxbaaz'))
+
+
+# ls=[1,3,5,2,6,8,3]
+# ls.sort()
+# print(ls)
+
+# ls=[1,3,5,2,6,8,3]
+# ls2=sorted(ls)
+# print(ls2)
+
+# matrix = [[0] * 3]*2
+# print(matrix)
