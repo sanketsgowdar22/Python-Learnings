@@ -1,0 +1,26 @@
+Scenario
+An IT company wants to manage employee information. 
+Each employee has an individual salary and department, but all employees work for the same company.
+
+Create a class called Employee.
+Requirements
+1. Create a class variable:
+   - company_name = "Infosys"
+   - employee_count = 0
+2. Create a constructor:
+   - employee_name
+   - employee_id
+   - salary
+   - department
+3. Every time an object is created, increase employee_count by one.
+4. Create an instance method display_employee(): 
+   - Display all employee details.
+5. Create an instance method update_salary(new_salary):
+   - Update the salary of a particular employee.
+6. Create a class method change_company_name(new_name):
+   - Update the company name.
+7. Create a class method get_employee_count():
+   - Return the total number of employees.
+8. Create a static method check_bonus_eligibility(salary):
+   - Return "Eligible" if salary is greater than or equal to ₹30,000.
+   - Otherwise, return "Not Eligible".
