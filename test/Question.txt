@@ -1,0 +1,147 @@
+E-Commerce Shopping and Billing Management System
+Scenario:
+An online shopping company wants to develop a Python-based Shopping and Billing Management System.
+The company sells different products, and customers can purchase multiple products in a single order.
+Your task is to develop a Python program that manages product information, calculates customer bills, applies discounts, and generates an order summary.
+Requirements
+Product Information
+Create a product inventory containing:
+•	Product ID
+•	Product Name
+•	Category
+•	Price
+•	Available Stock
+Use a dictionary to store product details.
+
+Sample inventory:
+Product ID	Product Name	Category	    Price	Stock
+101	        Laptop	        Electronics	    50000	10
+102	        Mouse	        Electronics	    500	    20
+103	        Keyboard	    Electronics	    1200	15
+104	        Chair	        Furniture	    3000	8
+105	        Table	        Furniture	    5000	5
+
+
+Accept:
+•	Customer ID
+•	Customer Name
+•	Number of products purchased
+•	Product ID
+•	Quantity
+
+Check the following conditions:
+•	Product ID must exist.
+•	Requested quantity must be greater than zero.
+•	Requested quantity must not exceed available stock.
+•	If the product is unavailable, display an appropriate message.
+
+Calculate the amount for each product.
+Formula:
+Product Amount = Price × Quantity
+Use a function to calculate the amount.
+
+
+
+Apply the following discount conditions based on the total purchase amount:
+
+Purchase Amount	    Discount
+Below ₹1,000	    No Discount
+₹1,000–₹4,999	    5%
+₹5,000–₹9,999	    10%
+₹10,000 and above	15%
+
+Calculate:
+•	Total purchase amount.
+•	Discount amount.
+•	GST (18%) on the discounted amount.
+•	Final payable amount.
+Formulas:
+Discount Amount = Total Amount × Discount Rate
+Discounted Amount = Total Amount - Discount Amount
+GST = Discounted Amount × 18 / 100
+
+Final Amount = Discounted Amount + GST
+Use the following data types:
+•	List: Store purchased product details.
+•	Tuple: Store fixed product categories.
+•	Set: Identify unique categories purchased.
+•	Dictionary: Store product inventory and customer details.
+
+Implement:
+•	map() to calculate individual product amounts.
+•	filter() to identify products costing more than ₹1,000.
+•	reduce() to calculate the total bill.
+•	lambda to sort purchased products by price.
+•	Display the most expensive purchased product.
+•	Display the cheapest purchased product.
+•	Display the total number of products purchased.
+•	Display unique product categories.
+•	Update inventory after a successful purchase.
+•	Use list comprehension to identify products with stock below 10.
+•	Use recursion to calculate the total quantity of purchased products.
+
+
+Sample Test Case 1
+Input:
+Customer ID: C101
+Customer Name: Rahul
+Number of products: 3
+
+Product 1:
+Product ID: 101
+Quantity: 1
+
+Product 2:
+Product ID: 102
+Quantity: 2
+
+Product 3:
+Product ID: 103
+Quantity: 1
+
+Expected Output:
+========== CUSTOMER BILL ==========
+Customer ID: C101
+Customer Name: Rahul
+Product Details:
+Laptop
+Price: ₹50,000
+Quantity: 1
+Amount: ₹50,000
+
+Mouse
+Price: ₹500
+Quantity: 2
+Amount: ₹1,000
+
+Keyboard
+Price: ₹1,200
+Quantity: 1
+Amount: ₹1,200
+--------------------------------
+Total Products: 4
+Total Amount: ₹52,200
+Discount: 15%
+Discount Amount: ₹7,830
+Discounted Amount: ₹44,370
+GST (18%): ₹7,986.60
+Final Payable Amount: ₹52,356.60
+--------------------------------
+Most Expensive Product: Laptop
+Cheapest Product: Mouse
+Unique Categories:
+{'Electronics'}
+Order Status: Successful
+
+Additional Test Case 2: Invalid Stock
+Input:
+Customer ID: C102
+Customer Name: Priya
+Product ID: 104
+Quantity: 15
+Expected Output:
+Product Name: Chair
+Available Stock: 8
+Requested Quantity: 15
+Error: Insufficient stock!
+Order Status: Failed
