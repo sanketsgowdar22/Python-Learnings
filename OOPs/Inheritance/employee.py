@@ -16,7 +16,7 @@ class Developer(Employee):
         
     def employee_details(self):
         print("*"*20)
-        print(f"EMployee Name:{self.emp_name}")
+        print(f"Employee Name:{self.emp_name}")
         print(f"Employee ID:{self.emp_id}")
         print(f"Employee Salary:{self.emp_sal}")
         print(f"Employee Department:{self.emp_dept}")
