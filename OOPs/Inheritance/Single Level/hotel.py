@@ -19,7 +19,7 @@ class DeluxeRoom(Room):
         self.extra_service = extra_service
         
     def total_cost(self):
-        print(f"Total Cost for Deluxe Room : {(self.days*self.price) + (self.days*self.extra_service)}")
+        print(f"Total Cost for Deluxe Room : {(self.days*self.price) + (self.extra_service)}")
 
 room1 = DeluxeRoom(105,2000,3,1500)
 room1.total_cost()
